@@ -22,4 +22,6 @@ No broker connection, private by default, and your data is yours to export.
 <img src="assets/brokers/tradovate.png" height="20" alt=""> Tradovate &nbsp;
 <img src="assets/brokers/webull.png" height="20" alt=""> Webull
 
+Brand kit (logos, icons, colors): [brand/README.md](https://github.com/traderbook-net/.github/blob/main/brand/README.md)
+
 Coming soon. Join the waitlist at **[traderbook.net](https://traderbook.net)**.
