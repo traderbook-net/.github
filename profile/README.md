@@ -17,16 +17,18 @@ TraderBook is a trading journal that checks every trade against your own strateg
 
 No broker connection, private by default, and your data is yours to export.
 
-**Import from 25 platforms**, including:
+<p align="center"><strong>Import from 25 platforms</strong>, including:</p>
 
-<img src="assets/brokers/ninjatrader.svg" height="20" alt=""> NinjaTrader &nbsp;
-<img src="assets/brokers/tradestation.png" height="20" alt=""> TradeStation &nbsp;
-<img src="assets/brokers/tradovate.png" height="20" alt=""> Tradovate &nbsp;
-<img src="assets/brokers/webull.png" height="20" alt=""> Webull &nbsp;
-<img src="assets/brokers/tradingview.png" height="20" alt=""> TradingView &nbsp;
-<img src="assets/brokers/topstepx.png" height="20" alt=""> TopstepX
+<p align="center">
+<img src="assets/brokers/ninjatrader.svg" height="20" alt="" align="absmiddle"> NinjaTrader &nbsp;
+<img src="assets/brokers/tradestation.png" height="20" alt="" align="absmiddle"> TradeStation &nbsp;
+<img src="assets/brokers/tradovate.png" height="20" alt="" align="absmiddle"> Tradovate &nbsp;
+<img src="assets/brokers/webull.png" height="20" alt="" align="absmiddle"> Webull &nbsp;
+<img src="assets/brokers/tradingview.png" height="20" alt="" align="absmiddle"> TradingView &nbsp;
+<img src="assets/brokers/topstepx.png" height="20" alt="" align="absmiddle"> TopstepX
+</p>
 
-Also ATAS, E*TRADE, Interactive Brokers, Lightspeed, MotiveWave, Moomoo, Quantower, Questrade, Rithmic, Sierra Chart, Silexx, Sterling Trader Pro, tastytrade, TC2000, TD Direct Investing, TEFS Evolution, thinkorswim, Tickblaze and TradeZero.
+<p align="center">Also ATAS, E*TRADE, Interactive Brokers, Lightspeed, MotiveWave, Moomoo, Quantower, Questrade, Rithmic, Sierra Chart, Silexx, Sterling Trader Pro, tastytrade, TC2000, TD Direct Investing, TEFS Evolution, thinkorswim, Tickblaze and TradeZero.</p>
 
 Brand kit (logos, icons, colors): [brand/README.md](https://github.com/traderbook-net/.github/blob/main/brand/README.md)
 
